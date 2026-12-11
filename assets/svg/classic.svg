@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" shape-rendering="crispEdges">
+<rect x="120" y="11" width="200" height="30" rx="9" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="680" y="11" width="200" height="30" rx="9" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="80" y="230" width="190" height="300" rx="95" fill="#e8ebf2" transform="rotate(12 175 380)"/>
+<rect x="730" y="230" width="190" height="300" rx="95" fill="#e8ebf2" transform="rotate(-12 825 380)"/>
+<rect x="60" y="50" width="880" height="380" rx="140" fill="#e8ebf2" />
+<rect x="285" y="63" width="110" height="26" rx="7.8" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="605" y="63" width="110" height="26" rx="7.8" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="182" y="154" width="36" height="112" rx="4" fill="#cfd4e0" />
+<rect x="144" y="192" width="112" height="36" rx="4" fill="#cfd4e0" />
+<rect x="182" y="154" width="36" height="36" rx="10.799999999999999" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="182" y="230" width="36" height="36" rx="10.799999999999999" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="144" y="192" width="36" height="36" rx="10.799999999999999" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="220" y="192" width="36" height="36" rx="10.799999999999999" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="800" cy="166" r="25" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="756" cy="210" r="25" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="844" cy="210" r="25" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="800" cy="254" r="25" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="420" cy="180" r="16" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="500" cy="180" r="20" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="580" cy="180" r="16" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="360" cy="330" r="56.7" fill="#b9bfcf" />
+<circle cx="360" cy="330" r="42" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="640" cy="330" r="56.7" fill="#b9bfcf" />
+<circle cx="640" cy="330" r="42" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+</svg>

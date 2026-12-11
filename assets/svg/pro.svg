@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" shape-rendering="crispEdges">
+<rect x="130" y="12" width="180" height="28" rx="8.4" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<rect x="690" y="12" width="180" height="28" rx="8.4" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<rect x="120" y="48" width="200" height="32" rx="9.6" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<rect x="680" y="48" width="200" height="32" rx="9.6" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<rect x="120" y="250" width="200" height="400" rx="100" fill="#2e3448" transform="rotate(10 220 450)"/>
+<rect x="680" y="250" width="200" height="400" rx="100" fill="#2e3448" transform="rotate(-10 780 450)"/>
+<rect x="110" y="90" width="780" height="360" rx="150" fill="#2e3448" />
+<circle cx="260" cy="220" r="59.400000000000006" fill="#1d2130" />
+<circle cx="260" cy="220" r="44" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<rect x="353" y="307" width="34" height="106" rx="4" fill="#4b5574" />
+<rect x="317" y="343" width="106" height="34" rx="4" fill="#4b5574" />
+<rect x="353" y="307" width="34" height="34" rx="10.2" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<rect x="353" y="379" width="34" height="34" rx="10.2" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<rect x="317" y="343" width="34" height="34" rx="10.2" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<rect x="389" y="343" width="34" height="34" rx="10.2" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<circle cx="740" cy="178" r="24" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<circle cx="698" cy="220" r="24" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<circle cx="782" cy="220" r="24" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<circle cx="740" cy="262" r="24" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<circle cx="630" cy="360" r="59.400000000000006" fill="#1d2130" />
+<circle cx="630" cy="360" r="44" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<circle cx="430" cy="200" r="16" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<circle cx="570" cy="200" r="16" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+<circle cx="500" cy="250" r="20" fill="#4b5574" stroke="#6c789c" stroke-width="3"/>
+</svg>

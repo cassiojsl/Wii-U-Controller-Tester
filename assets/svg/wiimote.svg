@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="900" viewBox="0 0 300 900" shape-rendering="crispEdges">
+<rect x="70" y="20" width="160" height="860" rx="40" fill="#e8ebf2" />
+<rect x="100" y="32" width="100" height="18" rx="9" fill="#1b1e29" />
+<rect x="233" y="245" width="34" height="110" rx="10.2" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="133" y="92" width="34" height="106" rx="4" fill="#cfd4e0" />
+<rect x="97" y="128" width="106" height="34" rx="4" fill="#cfd4e0" />
+<rect x="133" y="92" width="34" height="34" rx="10.2" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="133" y="164" width="34" height="34" rx="10.2" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="97" y="128" width="34" height="34" rx="10.2" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="169" y="128" width="34" height="34" rx="10.2" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="150" cy="265" r="40" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="104" cy="360" r="16" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="150" cy="360" r="17" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="196" cy="360" r="16" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="150" cy="620" r="24" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<circle cx="150" cy="700" r="24" fill="#cfd4e0" stroke="#9aa2b8" stroke-width="3"/>
+<rect x="112" y="832" width="12" height="12" rx="2" fill="#3ee8ff" />
+<rect x="134" y="832" width="12" height="12" rx="2" fill="#3ee8ff" />
+<rect x="156" y="832" width="12" height="12" rx="2" fill="#3ee8ff" />
+<rect x="178" y="832" width="12" height="12" rx="2" fill="#3ee8ff" />
+</svg>
